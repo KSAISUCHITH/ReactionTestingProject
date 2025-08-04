@@ -32,8 +32,9 @@ document.getElementById("square").onclick = ()=>{
     document.getElementById("square").style.display="none";
     var end= new Date().getTime();
     var time= (end-start)/1000;
-    alert(time+" seconds);
+    alert(time+" seconds");
     moveit();
 }
+
 
 
